@@ -2,6 +2,13 @@
   {
     "course": "mca",
     "semester": 3,
+    "resource_type": "pyq_data_mining_analytics",
+    "title": "2025",
+    "file_url": "https://drive.google.com/file/d/1OCzXjkFOkNDLp3C0rihGYcg3y7XuV9b3/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
     "resource_type": "pyq_network_programming",
     "title": "2205 June",
     "file_url": "https://drive.google.com/file/d/1RMBvS8wMhiPX8TOtLVzU-3Bu7nJGzqMb/view?usp=drivesdk"
