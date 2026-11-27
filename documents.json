@@ -2,6 +2,13 @@
   {
     "course": "mca",
     "semester": 1,
+    "resource_type": "pyqbridge_visual_basic",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1gBIEu7p-Sf4PjBW0N0_QjLv3-816avxf/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
     "resource_type": "pyqbridge_comp_fundamental_c",
     "title": "2025",
     "file_url": "https://drive.google.com/file/d/1sLxzpiibhouYQzy4QZIJ1Yk1zOkBQYQM/view?usp=drivesdk"
