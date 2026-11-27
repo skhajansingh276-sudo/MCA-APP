@@ -2,6 +2,13 @@
   {
     "course": "mca",
     "semester": 1,
+    "resource_type": "pyq_compiler_design",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1ZG6_oP3ELMYGAHOVdQ6AGN09M99IpV6Y/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
     "resource_type": "pyq_digital_design_arch",
     "title": "2025",
     "file_url": "https://drive.google.com/file/d/1NgS8OhAfdMs4YWlrizZkpRdux-ZJ4D9Z/view?usp=drivesdk"
