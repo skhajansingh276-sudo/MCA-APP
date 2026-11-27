@@ -2,6 +2,13 @@
   {
     "course": "mca",
     "semester": 1,
+    "resource_type": "pyq_computer_graphics",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1qxPhPm7pXByFg9HSDZQdWqGPibBgKzn3/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
     "resource_type": "pyqbridge_cpp_data_structure",
     "title": "2025",
     "file_url": "https://drive.google.com/file/d/1Q5hEDTT71F5PVMQ5a1aCH6wam7aAsOex/view?usp=drivesdk"
