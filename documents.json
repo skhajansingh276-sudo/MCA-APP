@@ -2,6 +2,13 @@
   {
     "course": "mca",
     "semester": 2,
+    "resource_type": "pyq_cloud_computing",
+    "title": "2023",
+    "file_url": "https://drive.google.com/file/d/1BaLzfeFmyJDDPsSrPoXU9Nc91aYL-jT4/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 2,
     "resource_type": "pyq_operating_system",
     "title": "2025",
     "file_url": "https://drive.google.com/file/d/1Z8XuROdtH2un3GUwAz1LAKkOsls-j8rA/view?usp=drivesdk"
