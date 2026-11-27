@@ -2,6 +2,13 @@
   {
     "course": "mca",
     "semester": 3,
+    "resource_type": "practical_network_programming",
+    "title": "Unix commands file (pdf file)",
+    "file_url": "https://drive.google.com/file/d/1cMWxgGt5kt-WRR_Z7M_R9fHELDaYm3SJ/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
     "resource_type": "sessional_network_programming",
     "title": "2026 (2)",
     "file_url": "https://drive.google.com/file/d/17GY2n_sK5FJNSl6vau-uvLK-inVjE8i4/view?usp=drivesdk"
