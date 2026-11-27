@@ -2,6 +2,13 @@
   {
     "course": "mca",
     "semester": 1,
+    "resource_type": "pyq_advanced_data_structure",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1UmmxXItXiC9orAPkufc7INZp37I450He/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
     "resource_type": "pyq_compiler_design",
     "title": "2025",
     "file_url": "https://drive.google.com/file/d/1NdAJfVb-xLXE-iqep94iRvTWh3YZIptY/view?usp=drivesdk"
