@@ -1,6 +1,6 @@
 {
   "latest_version_code": 27,
   "latest_version_name": "1.26",
-  "force_update": false,
+  "force_update": true,
   "update_message": "A new version of DCSA Department is available on Google Play Store. Please download the update first to continue using the app."
 }
