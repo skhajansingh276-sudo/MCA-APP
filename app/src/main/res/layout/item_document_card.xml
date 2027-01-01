@@ -1,64 +1,146 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:orientation="horizontal"
-    android:background="@drawable/bg_resource_card"
-    android:padding="16dp"
-    android:layout_marginHorizontal="20dp"
+    android:layout_marginHorizontal="16dp"
     android:layout_marginBottom="12dp"
-    android:elevation="2dp"
-    android:gravity="center_vertical"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:cardBackgroundColor="@android:color/transparent"
     android:clickable="true"
-    android:focusable="true">
-
-    <com.google.android.material.imageview.ShapeableImageView
-        android:id="@+id/ivDocumentIcon"
-        android:layout_width="48dp"
-        android:layout_height="48dp"
-        android:layout_marginEnd="16dp"
-        android:background="#eef2ff"
-        android:padding="2dp"
-        android:scaleType="centerCrop"
-        app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.SmallComponent"
-        app:strokeColor="#e2e8f0"
-        app:strokeWidth="1dp"
-        xmlns:app="http://schemas.android.com/apk/res-auto" />
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground">
 
     <LinearLayout
-        android:layout_width="0dp"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_weight="1"
-        android:orientation="vertical">
+        android:background="@drawable/bg_resource_card"
+        android:orientation="vertical"
+        android:padding="16dp">
 
-        <TextView
-            android:id="@+id/tvDocumentTitle"
+        <!-- Top Row: Icon + Title + Chevron -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Document Title"
-            android:textColor="@color/text_dark"
-            android:textSize="15sp"
-            android:textStyle="bold"
-            android:maxLines="4"
-            android:ellipsize="end"
-            android:fontFamily="@font/poppins_bold"
-            android:lineSpacingExtra="2dp" />
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
 
-        <TextView
-            android:id="@+id/tvDocumentStatus"
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/ivDocumentIcon"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:layout_marginEnd="14dp"
+                android:background="@color/tint_blue_bg"
+                android:padding="10dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_syllabus"
+                app:tint="@color/tint_blue_fg"
+                app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.SmallComponent"
+                app:strokeColor="@color/card_stroke"
+                app:strokeWidth="1dp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvDocumentTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Document Title"
+                    android:textColor="@color/text_dark"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:maxLines="3"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/poppins_bold"
+                    android:lineSpacingExtra="1dp" />
+
+                <TextView
+                    android:id="@+id/tvDocumentStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="PDF Document"
+                    android:textColor="@color/text_light"
+                    android:textSize="12sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:layout_marginTop="2dp" />
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:src="@drawable/ic_chevron_right"
+                app:tint="@color/text_light"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/divider_subtle"
+            android:layout_marginVertical="12dp" />
+
+        <!-- Bottom Action Row -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Tap to View Document"
-            android:textColor="@color/primary"
-            android:textSize="12sp"
-            android:layout_marginTop="4dp"
-            android:fontFamily="sans-serif-medium" />
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvOfflineTag"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Tap to Read Online"
+                android:textColor="@color/primary"
+                android:textSize="12sp"
+                android:fontFamily="sans-serif-medium" />
+
+            <LinearLayout
+                android:id="@+id/btnDownloadAction"
+                android:layout_width="wrap_content"
+                android:layout_height="34dp"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:background="@drawable/bg_badge_target"
+                android:paddingHorizontal="12dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground">
+
+                <ProgressBar
+                    android:id="@+id/pbDownloadAction"
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:layout_marginEnd="6dp"
+                    android:indeterminateTint="@color/primary"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/ivDownloadActionIcon"
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:src="@drawable/ic_download_cloud"
+                    app:tint="@color/primary"
+                    android:layout_marginEnd="5dp" />
+
+                <TextView
+                    android:id="@+id/tvDownloadActionText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📥 Download"
+                    android:textColor="@color/primary"
+                    android:textSize="11.5sp"
+                    android:fontFamily="@font/poppins_bold"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
     </LinearLayout>
-
-    <ImageView
-        android:layout_width="24dp"
-        android:layout_height="24dp"
-        android:src="@drawable/ic_chevron_right"
-        app:tint="#94a3b8"
-        xmlns:app="http://schemas.android.com/apk/res-auto" />
-</LinearLayout>
+</androidx.cardview.widget.CardView>

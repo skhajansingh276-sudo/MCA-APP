@@ -1,0 +1,16 @@
+.git
+.gradle
+.idea
+.kotlin
+.vscode
+app
+build
+gradle
+release
+gradlew
+gradlew.bat
+local.properties
+settings.gradle
+build.gradle
+gradle.properties
+Screenshot from 2026-06-07 18-43-24.png

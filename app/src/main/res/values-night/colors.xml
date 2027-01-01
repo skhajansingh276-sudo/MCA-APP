@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors (Dark Mode Overrides) -->
+    <color name="primary">#60A5FA</color>
+    <color name="primary_light">#93C5FD</color>
+    <color name="primary_dark">#1E3A8A</color>
+    <color name="accent_gold">#FBBF24</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Surface Hierarchy -->
+    <color name="bg_light">#0B1120</color>
+    <color name="card_background">#141D2F</color>
+    <color name="surface_subtle">#1C273D</color>
+    <color name="card_stroke">#26334D</color>
+    <color name="divider_subtle">#233048</color>
+
+    <!-- Text Colors -->
+    <color name="text_dark">#F8FAFC</color>
+    <color name="text_mid">#CBD5E1</color>
+    <color name="text_light">#94A3B8</color>
+
+    <!-- Bottom Nav -->
+    <color name="nav_active">#60A5FA</color>
+    <color name="nav_inactive">#64748B</color>
+
+    <!-- Semantic Icon & Banner Tints -->
+    <color name="tint_blue_bg">#172554</color>
+    <color name="tint_blue_fg">#60A5FA</color>
+    <color name="tint_green_bg">#064E3B</color>
+    <color name="tint_green_fg">#34D399</color>
+    <color name="tint_amber_bg">#451A03</color>
+    <color name="tint_amber_fg">#FBBF24</color>
+    <color name="tint_purple_bg">#2E1065</color>
+    <color name="tint_purple_fg">#A78BFA</color>
+    <color name="tint_teal_bg">#134E4A</color>
+    <color name="tint_teal_fg">#2DD4BF</color>
+    <color name="tint_red_bg">#450A0A</color>
+    <color name="tint_red_fg">#F87171</color>
+    <color name="tint_pink_bg">#500724</color>
+    <color name="tint_pink_fg">#F472B6</color>
+
+    <color name="banner_green_bg">#0B2B23</color>
+    <color name="banner_green_stroke">#14533C</color>
+    <color name="banner_green_title">#A7F3D0</color>
+    <color name="banner_green_sub">#6EE7B7</color>
+
+    <!-- Material / System -->
+    <color name="colorPrimary">#60A5FA</color>
+    <color name="colorPrimaryDark">#0B1120</color>
+    <color name="colorAccent">#FBBF24</color>
+</resources>

@@ -29,3 +29,46 @@
     public static *** println(...);
     public static *** print(...);
 }
+
+# Keep app's own classes from being obfuscated (helps debugging and prevents many R8 issues)
+-keep class com.mca.csdepartment.** { *; }
+
+# Fragment rules (Fragments are often accessed via reflection)
+-keep public class * extends androidx.fragment.app.Fragment {
+    public <init>();
+}
+
+# PDF Viewer Library rules
+-keep class com.github.barteksc.pdfviewer.** { *; }
+-keep class com.shockwave.** { *; }
+-keep class org.benoitlibert.pdfium.** { *; }
+-dontwarn com.github.barteksc.pdfviewer.**
+
+# SplashScreen rules
+-keep class androidx.core.splashscreen.** { *; }
+
+# WorkManager and Room Rules (Required to fix InitializationProvider crash)
+-keep class androidx.work.** { *; }
+-keep class androidx.room.** { *; }
+-keep class androidx.sqlite.** { *; }
+-keep class * extends androidx.room.RoomDatabase { *; }
+-keep class * extends androidx.sqlite.db.SupportSQLiteOpenHelper$Callback { *; }
+-keep class androidx.work.impl.WorkDatabase_Impl { *; }
+
+# OkHttp Rules
+-keepattributes Signature
+-keepattributes *Annotation*
+-keep class okhttp3.** { *; }
+-dontwarn okhttp3.**
+
+# Glide Rules
+-keep public class * implements com.bumptech.glide.module.GlideModule
+-keep public class * extends com.bumptech.glide.module.AppGlideModule
+-dontwarn com.bumptech.glide.**
+
+# ViewBinding rules
+-keep class com.mca.csdepartment.databinding.** { *; }
+
+# Google Play In-App Update rules
+-keep class com.google.android.play.core.** { *; }
+-dontwarn com.google.android.play.**

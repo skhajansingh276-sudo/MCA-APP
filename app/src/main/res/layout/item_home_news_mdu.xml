@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="11dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="top">
+
+            <TextView
+                android:id="@+id/tvNewsTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Notice headline"
+                android:textColor="@color/text_dark"
+                android:textSize="12.5sp"
+                android:fontFamily="sans-serif-medium"
+                android:lineSpacingMultiplier="1.2" />
+
+            <TextView
+                android:id="@+id/tvNewsNewBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEW"
+                android:textColor="@color/white"
+                android:textSize="9sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/poppins_bold"
+                android:background="@drawable/bg_pill_new"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="1.5dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="1dp"
+                android:visibility="visible" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="7dp">
+
+            <TextView
+                android:id="@+id/tvNewsBranch"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DCSA Department"
+                android:textColor="@color/white"
+                android:textSize="9.5sp"
+                android:fontFamily="sans-serif-medium"
+                android:background="@drawable/bg_pill_category"
+                android:paddingHorizontal="7dp"
+                android:paddingVertical="2.5dp"
+                android:layout_marginEnd="6dp" />
+
+            <TextView
+                android:id="@+id/tvNewsDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dated: 19/08/26"
+                android:textColor="@color/white"
+                android:textSize="9.5sp"
+                android:fontFamily="sans-serif-medium"
+                android:background="@drawable/bg_pill_date"
+                android:paddingHorizontal="7dp"
+                android:paddingVertical="2.5dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <View
+        android:id="@+id/newsDivider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/divider_subtle" />
+
+</LinearLayout>

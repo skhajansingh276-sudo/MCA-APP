@@ -16,7 +16,6 @@ class SemesterDetailFragment : Fragment() {
 
     private var semesterNumber: Int = 1
     private var courseId: String = "msc"
-    private var isPracticalDropdownOpen = false
 
     companion object {
         private const val ARG_SEMESTER = "semester_number"
@@ -52,6 +51,18 @@ class SemesterDetailFragment : Fragment() {
         // Update toolbar title
         (activity as? MainActivity)?.updateToolbarForSemester("Semester $semesterNumber")
 
+        // Set Header details dynamically
+        binding.tvHeaderCourse.text = if (courseId == "mca") "Master of Computer Applications" else "M.Sc. Computer Science"
+        
+        val romanSemester = when (semesterNumber) {
+            1 -> "I"
+            2 -> "II"
+            3 -> "III"
+            4 -> "IV"
+            else -> semesterNumber.toString()
+        }
+        binding.tvHeaderSemester.text = "Semester $romanSemester"
+
         // Set Syllabus Label dynamically
         binding.tvSyllabusLabel.text = "Semester $semesterNumber Syllabus"
 
@@ -68,64 +79,75 @@ class SemesterDetailFragment : Fragment() {
             )
         }
 
-        // Practical Files dropdown toggle -> now routes to separate screen
+        // Practical Files Click
         binding.itemPracticalFiles.setOnClickListener {
             if (courseId == "mca" && semesterNumber == 1) {
-                togglePracticalDropdown()
+                openFolders("Practical Files", "PracticalOptions")
+            } else if (courseId == "mca" && (semesterNumber == 2 || semesterNumber == 3 || semesterNumber == 4)) {
+                openFolders("Practical Files", "Practical")
             } else {
                 navAction("Practical Files")
             }
         }
 
-        binding.subItemBridgeCourse.setOnClickListener { navAction("Bridge Course") }
-        binding.subItemLabRecords.setOnClickListener { navAction("Practical Files") }
-
-        binding.itemLectureNotes.setOnClickListener { navAction("Lecture Notes") }
+        // Lecture Notes Click
+        binding.itemLectureNotes.setOnClickListener {
+            if (courseId == "mca" && semesterNumber == 1) {
+                openFolders("Lecture Notes", "NoteOptions")
+            } else if (courseId == "mca" && (semesterNumber == 2 || semesterNumber == 3 || semesterNumber == 4)) {
+                openFolders("Lecture Notes", "Note")
+            } else {
+                navAction("Lecture Notes")
+            }
+        }
 
         // ── Assignments: Navigate to SubjectFoldersFragment if semesters have subject folders ──
         binding.itemAssignments.setOnClickListener {
-            if (courseId == "mca" && (semesterNumber == 1 || semesterNumber == 4)) {
+            if (courseId == "mca" && (semesterNumber == 1 || semesterNumber == 2 || semesterNumber == 3 || semesterNumber == 4)) {
                 openFolders("Assignments", "Assignment")
             } else {
                 navAction("Assignments")
             }
         }
 
-        // ── Sessional Test: Navigate to SubjectFoldersFragment for Sem 4 ──
+        // ── Sessional Test: Navigate to SubjectFoldersFragment for Sem 1, 2, 3 & 4 ──
         binding.itemSessionalTest.setOnClickListener {
-            if (courseId == "mca" && semesterNumber == 4) {
+            if (courseId == "mca" && (semesterNumber == 1 || semesterNumber == 2 || semesterNumber == 3 || semesterNumber == 4)) {
                 openFolders("Sessional Test", "Sessional")
             } else {
                 navAction("Sessional Test")
             }
         }
 
-        // ── PYQs Bank: Navigate to SubjectFoldersFragment for Sem 4 ──
+        // ── PYQs Bank: Navigate to SubjectFoldersFragment for Sem 1, 2, 3 & 4 ──
         binding.itemPyqsBank.setOnClickListener {
-            if (courseId == "mca" && semesterNumber == 4) {
+            if (courseId == "mca" && semesterNumber == 1) {
+                openFolders("PYQs Bank", "PyqOptions")
+            } else if (courseId == "mca" && (semesterNumber == 2 || semesterNumber == 3 || semesterNumber == 4)) {
                 openFolders("PYQs Bank", "Pyq")
             } else {
                 navAction("PYQs Bank")
             }
         }
 
-        binding.itemSyllabus.setOnClickListener { navAction("Syllabus") }
-    }
+        // ── Syllabus Click: Directly open Syllabus documents without subject folders ──
+        binding.itemSyllabus.setOnClickListener {
+            navAction("Syllabus")
+        }
 
-    private fun togglePracticalDropdown() {
-        isPracticalDropdownOpen = !isPracticalDropdownOpen
-        if (isPracticalDropdownOpen) {
-            binding.layoutPracticalDropdown.visibility = View.VISIBLE
-            binding.ivDropdownArrow.animate().rotation(90f).setDuration(200).start()
+        // ── Project: Visible only for MCA Semester 2 & 4 (Directly open Project documents) ──
+        if (courseId == "mca" && (semesterNumber == 2 || semesterNumber == 4)) {
+            binding.rowProject.visibility = View.VISIBLE
+            binding.itemProject.setOnClickListener {
+                navAction("Project")
+            }
         } else {
-            binding.layoutPracticalDropdown.visibility = View.GONE
-            binding.ivDropdownArrow.animate().rotation(0f).setDuration(200).start()
+            binding.rowProject.visibility = View.GONE
         }
     }
 
     override fun onDestroyView() {
         super.onDestroyView()
-        (activity as? MainActivity)?.restoreToolbar()
         _binding = null
     }
 }

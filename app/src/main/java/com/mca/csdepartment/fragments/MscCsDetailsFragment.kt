@@ -47,10 +47,6 @@ class MscCsDetailsFragment : Fragment() {
                 binding.tvCourseHeroTitle.text = "MCA"
                 binding.tvCourseHeroDesc.text = "Masters in Computer Applications. Focuses on application development, software engineering, and core computing concepts."
             }
-            "dsml" -> {
-                binding.tvCourseHeroTitle.text = "MSc (DSML)"
-                binding.tvCourseHeroDesc.text = "Master of Science in Data Science and Machine Learning. Equipping students with advanced analytics and AI skills."
-            }
         }
 
         // Course Syllabus click

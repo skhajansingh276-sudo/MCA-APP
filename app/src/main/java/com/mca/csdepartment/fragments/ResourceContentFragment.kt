@@ -10,9 +10,12 @@ import android.widget.TextView
 import androidx.fragment.app.Fragment
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import com.google.android.gms.ads.nativead.NativeAd
 import com.mca.csdepartment.MainActivity
 import com.mca.csdepartment.R
 import com.mca.csdepartment.adapters.DocumentAdapter
+import com.mca.csdepartment.ads.AdConfig
+import com.mca.csdepartment.ads.AdManager
 import com.mca.csdepartment.models.DocumentModel
 import com.mca.csdepartment.network.HttpClient
 import kotlinx.coroutines.CoroutineScope
@@ -27,14 +30,16 @@ class ResourceContentFragment : Fragment() {
     private var courseId: String = "msc"
     private var semesterNum: Int = 1
     private var resourceType: String = "Resources"
-    
+
     private val documentList = mutableListOf<DocumentModel>()
+    private val loadedNativeAds = mutableListOf<NativeAd>()
     private lateinit var adapter: DocumentAdapter
 
     companion object {
         private const val ARG_COURSE = "course_id"
         private const val ARG_SEMESTER = "semester_number"
         private const val ARG_RESOURCE = "resource_type"
+        private const val MAX_NATIVE_ADS_PER_LIST = 3
 
         fun newInstance(courseId: String, semester: Int, resourceType: String): ResourceContentFragment {
             return ResourceContentFragment().apply {
@@ -70,12 +75,12 @@ class ResourceContentFragment : Fragment() {
         val progressBar = view.findViewById<ProgressBar>(R.id.progressBar)
         val tvPlaceholder = view.findViewById<TextView>(R.id.tvResourcePlaceholder)
 
-        adapter = DocumentAdapter(documentList)
+        adapter = DocumentAdapter()
         recyclerView.layoutManager = LinearLayoutManager(context)
         recyclerView.adapter = adapter
 
         val formattedType = resourceType.lowercase().replace(" ", "_")
-        
+
         progressBar.visibility = View.VISIBLE
         tvPlaceholder.visibility = View.GONE
         recyclerView.visibility = View.GONE
@@ -83,11 +88,16 @@ class ResourceContentFragment : Fragment() {
         fetchLocalDocuments(formattedType, progressBar, tvPlaceholder, recyclerView)
     }
 
-    private fun fetchLocalDocuments(formattedType: String, progressBar: ProgressBar, tvPlaceholder: TextView, recyclerView: RecyclerView) {
+    private fun fetchLocalDocuments(
+        formattedType: String,
+        progressBar: ProgressBar,
+        tvPlaceholder: TextView,
+        recyclerView: RecyclerView
+    ) {
         CoroutineScope(Dispatchers.IO).launch {
             var jsonString: String? = null
 
-            // 1. Try to fetch from Vercel Server
+            // 1. Try to fetch from Server
             try {
                 val client = HttpClient.instance
                 val request = Request.Builder()
@@ -128,7 +138,7 @@ class ResourceContentFragment : Fragment() {
 
             // 4. Parse JSON and update RecyclerView UI on Main Thread
             withContext(Dispatchers.Main) {
-                if (!isAdded) return@withContext
+                if (!isAdded || view == null) return@withContext
                 progressBar.visibility = View.GONE
 
                 if (jsonString != null) {
@@ -145,11 +155,11 @@ class ResourceContentFragment : Fragment() {
                             // Check if it matches course, semester, and resource type
                             if (course.equals(courseId, ignoreCase = true) &&
                                 semester == semesterNum &&
-                                resType.equals(formattedType, ignoreCase = true)) {
-                                
+                                resType.equals(formattedType, ignoreCase = true)
+                            ) {
                                 val title = obj.optString("title", "Document")
                                 val fileUrl = obj.optString("file_url", "")
-                                documentList.add(DocumentModel(title, fileUrl, 0L))
+                                documentList.add(DocumentModel(title, fileUrl, 0L, resType))
                             }
                         }
 
@@ -158,7 +168,8 @@ class ResourceContentFragment : Fragment() {
                             tvPlaceholder.text = "No documents found yet in $resourceType."
                         } else {
                             recyclerView.visibility = View.VISIBLE
-                            adapter.notifyDataSetChanged()
+                            adapter.setDocuments(documentList)
+                            loadNativeAdsIntoList(documentList.size)
                         }
                     } catch (e: Exception) {
                         tvPlaceholder.visibility = View.VISIBLE
@@ -170,5 +181,57 @@ class ResourceContentFragment : Fragment() {
                 }
             }
         }
+    }
+
+    private fun loadNativeAdsIntoList(docCount: Int) {
+        val ctx = context ?: return
+        if (docCount < 2 || AdManager.isAdminAdFree(ctx)) return
+
+        // Insert first native ad after 2nd document, then every NATIVE_AD_INTERVAL documents
+        val targetDocPositions = mutableListOf<Int>()
+        targetDocPositions.add(2)
+        var nextPos = 2 + AdConfig.NATIVE_AD_INTERVAL
+        while (nextPos <= docCount && targetDocPositions.size < MAX_NATIVE_ADS_PER_LIST) {
+            targetDocPositions.add(nextPos)
+            nextPos += AdConfig.NATIVE_AD_INTERVAL
+        }
+
+        var insertedCount = 0
+        targetDocPositions.forEach { baseDocIndex ->
+            AdManager.loadNativeAd(
+                context = ctx,
+                onLoaded = { nativeAd ->
+                    if (!isAdded || view == null || AdManager.isAdminAdFree(requireContext())) {
+                        nativeAd.destroy()
+                        return@loadNativeAd
+                    }
+                    loadedNativeAds.add(nativeAd)
+                    val insertPosition = baseDocIndex + insertedCount
+                    adapter.insertNativeAd(nativeAd, insertPosition)
+                    insertedCount++
+                }
+            )
+        }
+    }
+
+    fun clearNativeAds() {
+        if (::adapter.isInitialized) {
+            adapter.removeAllNativeAds()
+        }
+        loadedNativeAds.forEach { it.destroy() }
+        loadedNativeAds.clear()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        val ctx = context ?: return
+        if (AdManager.isAdminAdFree(ctx)) {
+            clearNativeAds()
+        }
+    }
+
+    override fun onDestroyView() {
+        clearNativeAds()
+        super.onDestroyView()
     }
 }

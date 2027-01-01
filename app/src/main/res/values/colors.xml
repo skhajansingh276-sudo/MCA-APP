@@ -1,25 +1,52 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Brand Colors -->
-    <color name="primary">#1A4FA0</color>
+    <color name="primary">#164694</color>
     <color name="primary_light">#2563EB</color>
-    <color name="primary_dark">#0F3170</color>
-    <color name="accent_gold">#E8A000</color>
+    <color name="primary_dark">#0D2B5E</color>
+    <color name="accent_gold">#D99100</color>
     <color name="white">#FFFFFF</color>
     <color name="black">#000000</color>
-    <color name="bg_light">#F5F7FC</color>
+
+    <!-- Surface Hierarchy -->
+    <color name="bg_light">#F4F6FB</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="surface_subtle">#EEF2F8</color>
+    <color name="card_stroke">#E2E8F0</color>
+    <color name="divider_subtle">#E5E9F2</color>
 
     <!-- Text Colors -->
-    <color name="text_dark">#111827</color>
-    <color name="text_mid">#374151</color>
-    <color name="text_light">#6B7280</color>
+    <color name="text_dark">#0F172A</color>
+    <color name="text_mid">#334155</color>
+    <color name="text_light">#64748B</color>
 
-    <!-- Bottom nav -->
-    <color name="nav_active">#1A4FA0</color>
-    <color name="nav_inactive">#9CA3AF</color>
+    <!-- Bottom Nav -->
+    <color name="nav_active">#164694</color>
+    <color name="nav_inactive">#94A3B8</color>
+
+    <!-- Semantic Icon & Banner Tints -->
+    <color name="tint_blue_bg">#EFF6FF</color>
+    <color name="tint_blue_fg">#1D4ED8</color>
+    <color name="tint_green_bg">#ECFDF5</color>
+    <color name="tint_green_fg">#047857</color>
+    <color name="tint_amber_bg">#FFFBEB</color>
+    <color name="tint_amber_fg">#B45309</color>
+    <color name="tint_purple_bg">#F5F3FF</color>
+    <color name="tint_purple_fg">#6D28D9</color>
+    <color name="tint_teal_bg">#F0FDFA</color>
+    <color name="tint_teal_fg">#0F766E</color>
+    <color name="tint_red_bg">#FEF2F2</color>
+    <color name="tint_red_fg">#B91C1C</color>
+    <color name="tint_pink_bg">#FDF2F8</color>
+    <color name="tint_pink_fg">#BE185D</color>
+
+    <color name="banner_green_bg">#ECFDF5</color>
+    <color name="banner_green_stroke">#A7F3D0</color>
+    <color name="banner_green_title">#065F46</color>
+    <color name="banner_green_sub">#047857</color>
 
     <!-- Material / System -->
-    <color name="colorPrimary">#1A4FA0</color>
-    <color name="colorPrimaryDark">#0F3170</color>
-    <color name="colorAccent">#E8A000</color>
+    <color name="colorPrimary">#164694</color>
+    <color name="colorPrimaryDark">#0D2B5E</color>
+    <color name="colorAccent">#D99100</color>
 </resources>

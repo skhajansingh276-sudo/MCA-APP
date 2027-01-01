@@ -1,4 +1,4 @@
-// ── CS Department App — app.js ──
+// ── DCSA Department App — app.js ──
 
 // Documents are stored in documents.json offline.
 
@@ -144,12 +144,12 @@ document.querySelectorAll('.drawer-link').forEach(link => {
     if (screen === 'home') {
       navHistory.length = 0;
       navHistory.push('screen-home');
-      navigateTo('screen-home', 'CS Department', false);
+      navigateTo('screen-home', 'DCSA Department', false);
     } else {
       if (currentScreen !== 'screen-home') {
         navHistory.length = 0;
         navHistory.push('screen-home');
-        navigateTo('screen-home', 'CS Department', false);
+        navigateTo('screen-home', 'DCSA Department', false);
         setTimeout(() => {
           const section = document.getElementById(screen);
           section?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -677,7 +677,7 @@ window.onclick = (e) => {
   if (e.target == profileModal) profileModal.style.display = "none";
 };
 
-console.log('%cCS Department App Loaded ✓', 'color:#1a4fa0; font-size:14px; font-weight:bold;');
+console.log('%cDCSA Department App Loaded ✓', 'color:#1a4fa0; font-size:14px; font-weight:bold;');
 
 // ── Toggle Drawer Dropdown ──
 function toggleDrawerDropdown(dropdownId, element) {

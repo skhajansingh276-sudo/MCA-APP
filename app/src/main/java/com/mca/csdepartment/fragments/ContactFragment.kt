@@ -22,16 +22,8 @@ class ContactFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        binding.ivDeveloperProfile.setOnClickListener {
-            val intent = Intent(requireContext(), com.mca.csdepartment.ProfileViewerActivity::class.java)
-            intent.putExtra("EXTRA_NAME", "Khajan Singh")
-            // Pass the local resource URI for the profile picture
-            intent.putExtra("EXTRA_URL", "android.resource://${requireContext().packageName}/drawable/developer_profile")
-            startActivity(intent)
-        }
-
         binding.cardWhatsApp.setOnClickListener {
-            openWhatsApp("919467960914")
+            openWhatsApp("918950736005")
         }
     }
 

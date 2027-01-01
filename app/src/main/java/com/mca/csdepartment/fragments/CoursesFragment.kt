@@ -5,6 +5,7 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
+import com.mca.csdepartment.MainActivity
 import com.mca.csdepartment.databinding.FragmentCoursesBinding
 
 class CoursesFragment : Fragment() {
@@ -20,22 +21,21 @@ class CoursesFragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
         
         val navFunction = { courseId: String ->
-            requireActivity().supportFragmentManager.beginTransaction()
-                .setCustomAnimations(
-                    android.R.anim.slide_in_left,
-                    android.R.anim.fade_out,
-                    android.R.anim.fade_in,
-                    android.R.anim.slide_out_right
-                )
-                .replace(com.mca.csdepartment.R.id.fragment_container, MscCsDetailsFragment.newInstance(courseId))
-                .addToBackStack(null)
-                .commit()
+            (activity as? MainActivity)?.navigateToFragment(
+                MscCsDetailsFragment.newInstance(courseId)
+            )
         }
 
         binding.cardMscCs.setOnClickListener { navFunction("msc") }
         binding.cardMca.setOnClickListener { navFunction("mca") }
-        binding.cardMscDsml.setOnClickListener { navFunction("dsml") }
+
+        binding.cardCoursesContribute.setOnClickListener {
+            (activity as? MainActivity)?.showContributeDialog()
+        }
     }
 
-    override fun onDestroyView() { super.onDestroyView(); _binding = null }
+    override fun onDestroyView() { 
+        super.onDestroyView()
+        _binding = null 
+    }
 }

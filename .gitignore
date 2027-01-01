@@ -8,3 +8,11 @@ release/
 local.properties
 *.iml
 .DS_Store
+.vercel
+
+GITHUB TOKEN
+MCA_App.apk
+native-debug-symbols.zip
+*.jks
+*.keystore
+.env

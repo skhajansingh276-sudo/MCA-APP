@@ -12,9 +12,9 @@
         android:title="COURSE" />
 
     <item
-        android:id="@+id/nav_help"
-        android:icon="@drawable/ic_help"
-        android:title="HELP" />
+        android:id="@+id/nav_faculty"
+        android:icon="@drawable/ic_school"
+        android:title="FACULTY" />
 
     <item
         android:id="@+id/nav_contact"

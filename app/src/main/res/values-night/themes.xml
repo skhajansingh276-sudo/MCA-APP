@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme (Dark Mode) -->
+    <style name="Theme.CSDepartment" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent_gold</item>
+        <item name="android:statusBarColor">@color/card_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="bottomNavigationStyle">@style/BottomNavStyle.Dark</item>
+    </style>
+
+    <!-- Instant Splash Screen Theme (Dark Mode) -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/bg_light</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/mdu_splash_icon</item>
+        <item name="postSplashScreenTheme">@style/Theme.Splash</item>
+    </style>
+
+    <style name="Theme.Splash" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:statusBarColor">@color/bg_light</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+    </style>
+
+    <!-- Bottom Navigation Style (Dark) -->
+    <style name="BottomNavStyle.Dark" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="android:background">@color/card_background</item>
+        <item name="itemIconTint">@color/bottom_nav_color</item>
+        <item name="itemTextColor">@color/bottom_nav_color</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+
+</resources>

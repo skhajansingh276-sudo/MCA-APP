@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/card_background"
+    android:padding="32dp">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Official MDU Logo -->
+    <ImageView
+        android:id="@+id/ivMduLogo"
+        android:layout_width="128dp"
+        android:layout_height="128dp"
+        android:src="@drawable/mdu_official_logo"
+        android:contentDescription="Maharshi Dayanand University Official Logo"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="MAHARSHI DAYANAND UNIVERSITY"
+        android:textColor="@color/primary"
+        android:textSize="16sp"
+        android:fontFamily="@font/poppins_bold"
+        android:textStyle="bold"
+        android:letterSpacing="0.06"
+        android:gravity="center" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Rohtak, Haryana • Est. 1976"
+        android:textColor="@color/text_light"
+        android:textSize="12sp"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center" />
+
+    <View
+        android:layout_width="44dp"
+        android:layout_height="3dp"
+        android:layout_marginVertical="16dp"
+        android:background="@color/accent_gold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Department of Computer Science &amp; Applications"
+        android:textColor="@color/text_dark"
+        android:textSize="13.5sp"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="NAAC Accredited 'A+' Grade University"
+        android:textColor="@color/text_light"
+        android:textSize="11sp"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.03"
+        android:layout_marginBottom="12dp" />
+
+</LinearLayout>
