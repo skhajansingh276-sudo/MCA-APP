@@ -2,6 +2,482 @@
   {
     "course": "mca",
     "semester": 3,
+    "resource_type": "pyq_computer_vision",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1qbuLyY49KO0bh8jhW-kvURf8U6Y-I9OK/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "pyq_computer_vision",
+    "title": "2023",
+    "file_url": "https://drive.google.com/file/d/1wrB8RQc34jkDYoy42B3OBw8WsjysVAnx/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "pyq_android_development",
+    "title": "2022-2024",
+    "file_url": "https://drive.google.com/file/d/14zajh8ovowlXcjffJuPTBz2wsJCXWnBE/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "pyq_data_mining_analytics",
+    "title": "2025",
+    "file_url": "https://drive.google.com/file/d/1OCzXjkFOkNDLp3C0rihGYcg3y7XuV9b3/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "pyq_network_programming",
+    "title": "2205 June",
+    "file_url": "https://drive.google.com/file/d/1RMBvS8wMhiPX8TOtLVzU-3Bu7nJGzqMb/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "pyq_network_programming",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1ONmT3zI7q1Rw5-ex8XlVzqgf6fWIhn7r/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "pyq_network_programming",
+    "title": "2023",
+    "file_url": "https://drive.google.com/file/d/1ON3crft_gxQW2_4Lz1DyS8UYrZZMyPRb/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 2,
+    "resource_type": "pyq_computer_networks",
+    "title": "2025",
+    "file_url": "https://drive.google.com/file/d/1s_5hzR0vctLim5XTZnBlBG3y1K4B5h9Z/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 2,
+    "resource_type": "pyq_cloud_computing",
+    "title": "2025",
+    "file_url": "https://drive.google.com/file/d/1P0R3g4QxQ3qEoS4v4ryBLToAzECdzupY/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 2,
+    "resource_type": "pyq_cloud_computing",
+    "title": "2023",
+    "file_url": "https://drive.google.com/file/d/1BaLzfeFmyJDDPsSrPoXU9Nc91aYL-jT4/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 2,
+    "resource_type": "pyq_operating_system",
+    "title": "2025",
+    "file_url": "https://drive.google.com/file/d/1Z8XuROdtH2un3GUwAz1LAKkOsls-j8rA/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyq_advanced_data_structure",
+    "title": "2025",
+    "file_url": "https://drive.google.com/file/d/11j9YqnSh0tSagHiXIvJW4_ZTbLQH82AQ/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyq_advanced_data_structure",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1UmmxXItXiC9orAPkufc7INZp37I450He/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyq_compiler_design",
+    "title": "2025",
+    "file_url": "https://drive.google.com/file/d/1NdAJfVb-xLXE-iqep94iRvTWh3YZIptY/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyq_compiler_design",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1ZG6_oP3ELMYGAHOVdQ6AGN09M99IpV6Y/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyq_digital_design_arch",
+    "title": "2025",
+    "file_url": "https://drive.google.com/file/d/1NgS8OhAfdMs4YWlrizZkpRdux-ZJ4D9Z/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyq_digital_design_arch",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1M4qICo_iaWofahymIDaA9O-AhsHfbbf1/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyq_oops_java",
+    "title": "2025",
+    "file_url": "https://drive.google.com/file/d/1OaLEI6zR-RKOZJetedBcg4xIZWaxr4Ij/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyq_oops_java",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1wi7yS9enOr9EcPrgByJYWkufojfPzmss/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyq_computer_graphics",
+    "title": "2025",
+    "file_url": "https://drive.google.com/file/d/1Kf8WGKMiyYQZ4zxuyEG8b3uI43YU2I9G/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyq_computer_graphics",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1qxPhPm7pXByFg9HSDZQdWqGPibBgKzn3/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyqbridge_cpp_data_structure",
+    "title": "2025",
+    "file_url": "https://drive.google.com/file/d/1Q5hEDTT71F5PVMQ5a1aCH6wam7aAsOex/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyqbridge_cpp_data_structure",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1N1QePtf1wTNZM8aJ7cUYS7ahbAHTWu_5/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyqbridge_visual_basic",
+    "title": "2025",
+    "file_url": "https://drive.google.com/file/d/1oBK42kr1ixfzZoq1M91gRU7a9pLUzihM/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyqbridge_visual_basic",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1gBIEu7p-Sf4PjBW0N0_QjLv3-816avxf/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyqbridge_comp_fundamental_c",
+    "title": "2025",
+    "file_url": "https://drive.google.com/file/d/1sLxzpiibhouYQzy4QZIJ1Yk1zOkBQYQM/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyqbridge_comp_fundamental_c",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1DvXpfUlx10M3e3kRX_HVG64VEb9IELiV/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "pyqbridge_comp_fundamental_c",
+    "title": "2023",
+    "file_url": "https://drive.google.com/file/d/1G8VwUdEbPnhK9QJLxAYOmKMS6moUVc99/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "practical_network_programming",
+    "title": "Unix commands file (word file)",
+    "file_url": "https://docs.google.com/document/d/1fBy_jX6Nc8xjHdIAIs8q1eBXXV_VW9gO/edit?usp=drivesdk&ouid=103702699470165130862&rtpof=true&sd=true"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "practical_network_programming",
+    "title": "Unix commands file (pdf file)",
+    "file_url": "https://drive.google.com/file/d/1cMWxgGt5kt-WRR_Z7M_R9fHELDaYm3SJ/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "sessional_network_programming",
+    "title": "2026 (2)",
+    "file_url": "https://drive.google.com/file/d/17GY2n_sK5FJNSl6vau-uvLK-inVjE8i4/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "sessional_data_mining_analytics",
+    "title": "2026 (2)",
+    "file_url": "https://drive.google.com/file/d/1y0mjElEtkyQL9DMS2CVxu6Y6k5iVCuNb/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "practical_network_programming",
+    "title": "Word File",
+    "file_url": "https://docs.google.com/document/d/1ZK9H2ukOhSM9z1qRjev6GqTL6rmdsgzm/edit?usp=drivesdk&ouid=103702699470165130862&rtpof=true&sd=true"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "practical_data_mining_analytics",
+    "title": "Word File",
+    "file_url": "https://docs.google.com/document/d/1OibvgXJeyoA3Sm12ehN9lTli4kZON41c/edit?usp=drivesdk&ouid=103702699470165130862&rtpof=true&sd=true"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "practical_computer_vision",
+    "title": "Word File",
+    "file_url": "https://docs.google.com/document/d/1Bn_LxlgFWEI2k3kcoIhFbMOIxt8cCpN_/edit?usp=drivesdk&ouid=103702699470165130862&rtpof=true&sd=true"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "practical_android_development",
+    "title": "Word File",
+    "file_url": "https://docs.google.com/document/d/1BcabS4TtIutfKTWxrWOxiTEHByla5PXe/edit?usp=drivesdk&ouid=103702699470165130862&rtpof=true&sd=true"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "practical_ai_computational_intelligence",
+    "title": "Word File",
+    "file_url": "https://docs.google.com/document/d/1uVnJwtUMvZNKPBK0Fs5rER_kdT5R0BKY/edit?usp=drivesdk&ouid=103702699470165130862&rtpof=true&sd=true"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "practical_data_mining_analytics",
+    "title": "Data Mining",
+    "file_url": "https://drive.google.com/file/d/1WD8J1jOF0pCTs-9SBH92m2UzGBx9XS9h/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "practical_network_programming",
+    "title": "Network Programming",
+    "file_url": "https://drive.google.com/file/d/10rgWZJrcnY0ec8oQyGMaMFQEv_TsQj7V/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "practical_computer_vision",
+    "title": "Computer Vision",
+    "file_url": "https://drive.google.com/file/d/1jP32tBhzbtcPvAcNtn9NEv48M9GZ109_/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "practical_android_development",
+    "title": "Android Mobile Application Development",
+    "file_url": "https://drive.google.com/file/d/1Urjbpjx0lod2F7dBwoivGdz117K2J6xz/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "practical_ai_computational_intelligence",
+    "title": "AI AND CI",
+    "file_url": "https://drive.google.com/file/d/1h1j0ViRAFo3cBgZ1TDFv4xZGJH5XfwVd/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_digital_design_arch",
+    "title": "2025(2)",
+    "file_url": "https://drive.google.com/file/d/16JCk19rHYfuJsH9G0cU0tIcRoofiyp_A/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_computer_graphics",
+    "title": "2025(2)",
+    "file_url": "https://drive.google.com/file/d/1W3OOakii_RKFZgZvGaqgCLzt8gvDzv9c/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_compiler_design",
+    "title": "2025(2)",
+    "file_url": "https://drive.google.com/file/d/1EuA-OoJG0ugUi-j0Z_e70iwWstvN76ip/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_advanced_data_structure",
+    "title": "2025(2)",
+    "file_url": "https://drive.google.com/file/d/1FSxeMLBJK5LDHcqUoRB0p_YmUHSL7hx5/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_oops_java",
+    "title": "2025(2)",
+    "file_url": "https://drive.google.com/file/d/1Gofyf4llUErTiD0IEjpzGoP7vfYK3Q6P/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_oops_java",
+    "title": "2025(1)",
+    "file_url": "https://drive.google.com/file/d/1SQxmEtPyr5eovdnfhR3QOAXyogCCrTsy/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_oops_java",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1I9J8niNF7HYZZYaJQyD9g_0jKFgtA9TB/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_oops_java",
+    "title": "2023",
+    "file_url": "https://drive.google.com/file/d/1zlob9r-Nts0mBsCZkeUqcmeU_k0KpZ51/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_computer_graphics",
+    "title": "2025(1)",
+    "file_url": "https://drive.google.com/file/d/1E18-O5Fr46hqJ6RowZlR39vqr1Sy1Wsb/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_digital_design_arch",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1XQ14cM3QFUQiMhU1K2Vzw7FDGB6ROFEp/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_digital_design_arch",
+    "title": "2023",
+    "file_url": "https://drive.google.com/file/d/1-DISdOYJpE5C8oGrBIx8Yp146FNaEalT/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_compiler_design",
+    "title": "2025(1)",
+    "file_url": "https://drive.google.com/file/d/1xmaSTGCk-LcccTI7yjWz3ODop28sYIEX/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_compiler_design",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/12gDxinXOt-i3D7mE6975V8uYSXQttEzz/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_compiler_design",
+    "title": "2023",
+    "file_url": "https://drive.google.com/file/d/1gw66k7kEPnOmX8-Q_qzMvH4KVUfPTP20/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_advanced_data_structure",
+    "title": "2025(1)",
+    "file_url": "https://drive.google.com/file/d/1xncj_J1QxbHi9vIvVvwot7pEs039G52N/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_advanced_data_structure",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1ahJH4NdQjctyMOpee5qrQjdR3MG1Sf3c/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_advanced_data_structure",
+    "title": "2023",
+    "file_url": "https://drive.google.com/file/d/1YuCEiP3AJc5vx_A2DRdnEAmRNC7_zptK/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_computer_graphics",
+    "title": "2025(1)",
+    "file_url": "https://drive.google.com/file/d/1NEd8cEhsHI1jIfGgUypvQ3ZfdUw-LZR7/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_computer_graphics",
+    "title": "2024",
+    "file_url": "https://drive.google.com/file/d/1t8pLQsa0G5aLM7zws4sW0e5ZFGBkkuBv/view?usp=drive_link"
+  },
+  {
+    "course": "mca",
+    "semester": 1,
+    "resource_type": "sessional_computer_graphics",
+    "title": "2023",
+    "file_url": "https://drive.google.com/file/d/1sOBZcFAq7PhgJVtQdd0z8EaP_eR78oot/view?usp=sharing"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "sessional_ai_computational_intelligence",
+    "title": "1.  ARTIFICIAL INTELLIGENCE AND COMPUTATIONAL INTELLIGENCE",
+    "file_url": "https://drive.google.com/file/d/1RbPUTNFNxu2pEGjdeXUhNzT1K84Dbpel/view?usp=drivesdk"
+  },
+  {
+    "course": "msc",
+    "semester": 3,
+    "resource_type": "sessional_test",
+    "title": "1. Java Programming",
+    "file_url": "https://drive.google.com/file/d/1Px1S4W-2tz5pv2Ii5KadtaGoYgOSSi31/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "sessional_computer_vision",
+    "title": "1.  2026",
+    "file_url": "https://drive.google.com/file/d/1OsCT9lFEhe38DV-JMxuI3xaBQll_ZcRc/view?usp=drivesdk"
+  },
+  {
+    "course": "msc",
+    "semester": 3,
+    "resource_type": "sessional_test",
+    "title": "1.  Computer Graphics 2026",
+    "file_url": "https://drive.google.com/file/d/1Hcv0CO8Yu5O9coRH1Zd1mqyjZgl3su53/view?usp=drivesdk"
+  },
+  {
+    "course": "msc",
+    "semester": 3,
+    "resource_type": "sessional_test",
+    "title": "1.   Design and Analysis of Algorithms 2026",
+    "file_url": "https://drive.google.com/file/d/1_X5obqaLBzEqAOg3eHI_7vl7bQDbKQoz/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
+    "resource_type": "sessional_data_mining_analytics",
+    "title": "1.  2026",
+    "file_url": "https://drive.google.com/file/d/18QBwn7u9nrzIz-FBGJS0zuZ0QDCqy2B5/view?usp=drivesdk"
+  },
+  {
+    "course": "mca",
+    "semester": 3,
     "resource_type": "note_ai_computational_intelligence",
     "title": "UNIT 1",
     "file_url": "https://drive.google.com/file/d/1CEJCIr-CKUvn0v_E5Ffs7mvqnNx34iPU/view?usp=drive_link"
